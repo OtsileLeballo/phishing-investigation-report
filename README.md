@@ -11,10 +11,6 @@ This repository contains a completed phishing investigation report based on a si
 - IOC extraction and documentation
 - Security report writing
 
-# Report File
-- [Full Investigation Report (PDF)](WellsFargo_Phishing_Report.pdf)
-
-- [Raw Email Source Code](email_source.eml)
 
 # Tools Used
 - MXToolbox Email Header Analyzer
